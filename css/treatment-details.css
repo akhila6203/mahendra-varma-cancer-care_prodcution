@@ -1,0 +1,128 @@
+.dt-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.dt-split > :only-child {
+  grid-column: 1/-1;
+}
+.dt-split img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.dt-sec {
+  margin-top: 52px;
+}
+.dt-sec h3 {
+  font-size: 26px;
+  margin-bottom: 14px;
+}
+.dt-sec ul,
+.dt-sec ol {
+  padding-left: 20px;
+}
+.dt-sec li {
+  margin: 8px 0;
+}
+.dt-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  list-style: none;
+  padding: 0 !important;
+  counter-reset: s;
+}
+.dt-cards li {
+  background: #fff;
+  border: 1px solid #e6e8ef;
+  border-top: 3px solid #0b49a0;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 0;
+}
+.dt-steps li::before {
+  counter-increment: s;
+  content: counter(s);
+  display: block;
+  font-weight: 700;
+  font-size: 22px;
+  color: #b8246f;
+  margin-bottom: 6px;
+}
+.dt-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.dt-box {
+  border: 1px solid #e6e8ef;
+  border-radius: 16px;
+  padding: 26px;
+  background: #f7f9fd;
+}
+.dt-box + .dt-box {
+  background: #fff4fa;
+}
+.dt-cta {
+  margin-top: 44px;
+  background: #072f69;
+  color: #fff;
+  border-radius: 16px;
+  padding: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+.dt-note {
+  margin-top: 16px;
+  color: #606b78;
+}
+@media (max-width: 1199px) {
+  .dt-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  .dt-split,
+  .dt-two,
+  .dt-cards {
+    grid-template-columns: 1fr;
+  }
+  .dt-sec {
+    margin-top: 36px;
+  }
+}
+
+.dt-band {
+  background: #f4f7fc;
+  padding: 32px;
+  border-radius: 18px;
+}
+.dt-box > i {
+  font-size: 24px;
+  color: #b8246f;
+}
+
+.dt-faq {
+  max-width: 900px;
+  margin-inline: auto;
+}
+.dt-faq > h3 {
+  text-align: center;
+}
+.dt-help {
+  margin-top: 28px;
+  text-align: center;
+  background: #f4f7fc;
+  border: 1px solid #e6e8ef;
+  border-radius: 16px;
+  padding: 28px;
+}
+.dt-help .btns {
+  justify-content: center;
+}

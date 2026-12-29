@@ -1,0 +1,1422 @@
+.hero {
+  position: relative;
+  height: 600px;
+  background: var(--navy);
+  overflow: hidden;
+}
+.slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.8s,
+    visibility 0.8s;
+  display: flex;
+  align-items: center;
+}
+.slide.on {
+  opacity: 1;
+  visibility: visible;
+}
+.slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(7, 47, 105, 0.94),
+    rgba(7, 47, 105, 0.65) 55%,
+    rgba(7, 47, 105, 0.15)
+  );
+}
+.slide .wrap {
+  position: relative;
+  width: 100%;
+  color: #fff;
+}
+.slide p {
+  color: var(--pink);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.slide h1 {
+  color: #fff;
+  font-size: 54px;
+  max-width: 680px;
+}
+.slide h4 {
+  font-weight: 400;
+  font-size: 19px;
+  max-width: 520px;
+  margin-top: 12px;
+}
+.hero button {
+  position: absolute;
+  bottom: 18px;
+  right: 80px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 0;
+  background: #fff;
+  color: var(--blue);
+  font-size: 26px;
+  cursor: pointer;
+}
+.hero .next {
+  right: 28px;
+}
+@media (max-width: 767px) {
+  .hero {
+    height: 520px;
+  }
+  .slide h1 {
+    font-size: 34px;
+  }
+  .slide h4 {
+    font-size: 16px;
+  }
+  .slide::before {
+    background: rgba(7, 47, 105, 0.72);
+  }
+}
+/* ===== home.css updates ===== */
+.hero .slide::before {
+  background: linear-gradient(
+    90deg,
+    rgba(7, 47, 105, 0.93),
+    rgba(7, 47, 105, 0.55) 55%,
+    transparent
+  );
+}
+.hero h1 strong {
+  display: block;
+  color: #ff93d0;
+}
+.hero button.prev,
+.hero button.next {
+  top: 50%;
+  bottom: auto;
+  transform: translateY(-50%);
+  z-index: 3;
+}
+.hero button.prev {
+  left: 14px;
+  right: auto;
+}
+.hero .next {
+  right: 14px;
+}
+.hero .slide .wrap {
+  width: calc(100% - 140px) !important;
+}
+.ux-dots {
+  position: absolute;
+  bottom: 16px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  z-index: 3;
+}
+.hero .ux-dots button {
+  position: static;
+  width: 11px;
+  height: 11px;
+  border-radius: 9px;
+  padding: 0;
+  background: #ffffff80;
+}
+.hero .ux-dots button.on {
+  width: 28px;
+  background: #ff93d0;
+}
+.hero .slide .wrap {
+  width: min(100% - 140px, 1600px) !important;
+}
+.hero .slide h1 {
+  max-width: 1050px !important;
+  font-size: 52px;
+}
+.hero .slide h4 {
+  max-width: 850px !important;
+}
+/* .home-row>*>:nth-child(n+5){display:none!important} */
+.home-row + *,
+.home-row ~ .mv-more-btn,
+.home-row .mv-more-btn {
+  margin-top: 22px;
+}
+.mv-more-btn {
+  display: none !important;
+}
+.home-gallery .gallery-photo-grid > :nth-child(n + 5),
+.home-gallery #galleryPhotoGrid > :nth-child(n + 5),
+.home-gallery #galleryVideoGrid > :nth-child(n + 5) {
+  display: none;
+}
+
+.cta {
+  background: #072f69;
+  color: #fff;
+  border-radius: 14px;
+  text-align: center;
+  padding: 64px 24px;
+}
+.cta h2 {
+  color: #fff;
+  font-size: clamp(28px, 3vw, 46px) !important;
+}
+.cta h2 span {
+  color: #ff93d0;
+}
+.cta .btns {
+  justify-content: center;
+  gap: 40px;
+}
+.cta .btn {
+  background: none;
+  border: 1px solid #ffffff55;
+  color: #ff93d0;
+}
+
+/* =========================================
+   HOME PAGE - SECTION DESCRIPTIONS
+========================================= */
+
+.home-section-heading {
+  max-width: 850px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+
+.home-section-heading > p:not(.kicker):not(.testimonial-demo-note) {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #5f6d7d;
+  max-width: 780px;
+  margin: 12px auto 0;
+}
+
+/* =========================================
+   PATIENT STORIES
+========================================= */
+
+.home-testimonials-section {
+  background: #f5f8fc;
+  padding: 65px 0;
+  overflow: hidden;
+}
+
+.home-testimonials-section .home-section-heading {
+  margin-bottom: 38px;
+}
+
+.testimonial-demo-note {
+  display: inline-block;
+  margin: 15px auto 0 !important;
+  padding: 10px 16px;
+  background: #fff3e6;
+  color: #8a4b08 !important;
+  border: 1px solid #f3d4ad;
+  border-radius: 7px;
+  font-size: 14px !important;
+  line-height: 1.6;
+}
+
+.testimonial-slider {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+
+.testimonial-window {
+  width: 100%;
+  overflow: hidden;
+}
+
+.testimonial-track {
+  display: flex;
+  gap: 22px;
+  transition: transform 0.45s ease;
+  will-change: transform;
+}
+
+.testimonial-card {
+  flex: 0 0 calc((100% - 44px) / 3);
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 28px 25px;
+  background: #fff;
+  border: 1px solid #e4eaf1;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(20, 48, 80, 0.06);
+  display: flex;
+  flex-direction: column;
+  min-height: 260px;
+}
+
+.testimonial-quote {
+  color: #0b49a0;
+  font-family: Georgia, serif;
+  font-size: 48px;
+  line-height: 1;
+  height: 40px;
+}
+
+.testimonial-message {
+  color: #536274;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 12px 0 24px;
+  flex: 1;
+}
+
+.testimonial-person {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border-top: 1px solid #edf0f4;
+  padding-top: 17px;
+}
+
+.testimonial-avatar {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #eaf1fb;
+  color: #0b49a0;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.testimonial-person h3 {
+  font-size: 17px;
+  color: #183b62;
+  margin: 0 0 5px;
+}
+
+.testimonial-person span {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #788596;
+}
+
+.testimonial-arrow {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  border: 0;
+  border-radius: 50%;
+  background: #0b49a0;
+  color: #fff;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background 0.25s ease;
+}
+
+.testimonial-arrow:hover {
+  background: #183b62;
+}
+
+.testimonial-arrow:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.testimonial-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  margin-top: 28px;
+}
+
+.testimonial-dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: #c5d0dd;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.testimonial-dot.active {
+  width: 25px;
+  background: #0b49a0;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .testimonial-card {
+    flex-basis: calc((100% - 22px) / 2);
+  }
+
+  .testimonial-slider {
+    gap: 10px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+  .home-testimonials-section {
+    padding: 45px 0;
+  }
+
+  .home-section-heading {
+    margin-bottom: 25px;
+  }
+
+  .home-section-heading > p:not(.kicker):not(.testimonial-demo-note) {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .testimonial-slider {
+    gap: 7px;
+  }
+
+  .testimonial-card {
+    flex-basis: 100%;
+    padding: 23px 20px;
+    min-height: 245px;
+  }
+
+  .testimonial-message {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .testimonial-arrow {
+    width: 34px;
+    height: 34px;
+    flex-basis: 34px;
+    font-size: 13px;
+  }
+
+  .testimonial-demo-note {
+    font-size: 14px !important;
+  }
+}
+
+/* =========================================
+   WHY CHOOSE DR. MAHENDRA VARMA
+========================================= */
+
+.home-why-section {
+  padding: 65px 0;
+  background: #f5f8fc;
+}
+
+.home-why-section .home-section-heading {
+  max-width: 850px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.home-why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+.home-why-card {
+  background: #ffffff;
+  border: 1px solid #e5ebf2;
+  border-radius: 12px;
+  padding: 30px 22px;
+  text-align: center;
+  box-shadow: 0 5px 18px rgba(20, 48, 80, 0.05);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-why-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(20, 48, 80, 0.1);
+}
+
+.home-why-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf1fb;
+  color: #0b49a0;
+  border-radius: 50%;
+  margin-bottom: 18px;
+  font-size: 24px;
+}
+
+.home-why-card h3 {
+  color: #183b62;
+  font-size: 19px;
+  line-height: 1.4;
+  margin: 0 0 12px;
+}
+
+.home-why-card p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Why Choose - Tablet */
+
+@media (max-width: 1100px) {
+  .home-why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+/* Why Choose - Mobile */
+
+@media (max-width: 767px) {
+  .home-why-section {
+    padding: 45px 0;
+  }
+
+  .home-why-section .home-section-heading {
+    margin-bottom: 25px;
+  }
+
+  .home-why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .home-why-card {
+    padding: 23px 14px;
+    border-radius: 10px;
+  }
+
+  .home-why-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 20px;
+    margin-bottom: 13px;
+  }
+
+  .home-why-card h3 {
+    font-size: 16px;
+    margin-bottom: 9px;
+  }
+
+  .home-why-card p {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+}
+
+@media (max-width: 380px) {
+  .home-why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-why-card {
+    padding: 24px 18px;
+  }
+}
+
+/* =========================================
+   FREQUENTLY ASKED QUESTIONS
+========================================= */
+
+.home-faq-section {
+  padding: 65px 0;
+  background: #f5f8fc;
+}
+
+.home-faq-section .home-section-heading {
+  max-width: 850px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.home-faq {
+  max-width: 950px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.home-faq details {
+  background: #ffffff;
+  border: 1px solid #e2e9f1;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(20, 48, 80, 0.04);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.home-faq details[open] {
+  border-color: #b8cce5;
+  box-shadow: 0 6px 18px rgba(20, 48, 80, 0.07);
+}
+
+.home-faq summary {
+  position: relative;
+  padding: 20px 55px 20px 22px;
+  color: #183b62;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+  list-style: none;
+  transition: color 0.25s ease;
+}
+
+.home-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.home-faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #eaf1fb;
+  color: #0b49a0;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.home-faq details[open] summary {
+  color: #0b49a0;
+}
+
+.home-faq details[open] summary::after {
+  content: "−";
+  background: #0b49a0;
+  color: #ffffff;
+}
+
+.home-faq details p {
+  padding: 0 22px 21px;
+  margin: 0;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.8;
+  border-top: 1px solid #edf1f5;
+  padding-top: 16px;
+}
+
+/* FAQ - Tablet */
+
+@media (max-width: 1024px) {
+  .home-faq {
+    max-width: 100%;
+  }
+}
+
+/* FAQ - Mobile */
+
+@media (max-width: 767px) {
+  .home-faq-section {
+    padding: 45px 0;
+  }
+
+  .home-faq-section .home-section-heading {
+    margin-bottom: 25px;
+  }
+
+  .home-faq {
+    gap: 11px;
+  }
+
+  .home-faq summary {
+    padding: 17px 48px 17px 16px;
+    font-size: 16px;
+  }
+
+  .home-faq summary::after {
+    right: 14px;
+    width: 26px;
+    height: 26px;
+    font-size: 19px;
+  }
+
+  .home-faq details p {
+    padding: 14px 16px 18px;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+}
+
+/* =========================================
+   RESPONSIVE HOME PAGE FIXES
+   TABLET AND MOBILE
+========================================= */
+
+/* -----------------------------------------
+   1. WHY CHOOSE US - MOBILE ONE BY ONE
+----------------------------------------- */
+
+@media (max-width: 767px) {
+  .home-why-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  .home-why-card {
+    width: 100%;
+    padding: 22px 20px;
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .home-why-icon {
+    margin-bottom: 12px;
+  }
+
+  .home-why-card h3 {
+    font-size: 18px;
+  }
+
+  .home-why-card p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+}
+
+/* -----------------------------------------
+   2. SPECIALITIES, TREATMENTS, BLOGS
+   TABLET - 2 COLUMNS
+----------------------------------------- */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  #cancerSpecialtiesGrid,
+  #treatmentsGrid,
+  #blogGrid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 22px !important;
+  }
+
+  #cancerSpecialtiesGrid > *,
+  #treatmentsGrid > *,
+  #blogGrid > * {
+    display: block !important;
+    min-width: 0;
+  }
+}
+
+/* -----------------------------------------
+   3. SPECIALITIES, TREATMENTS, BLOGS
+   MOBILE - 3 CARDS HORIZONTAL SCROLL
+----------------------------------------- */
+
+@media (max-width: 767px) {
+  #cancerSpecialtiesGrid,
+  #treatmentsGrid,
+  #blogGrid {
+    display: grid !important;
+
+    grid-template-columns: repeat(3, minmax(240px, 1fr)) !important;
+
+    gap: 14px !important;
+
+    overflow-x: auto !important;
+
+    overflow-y: hidden !important;
+
+    scroll-snap-type: x mandatory;
+
+    -webkit-overflow-scrolling: touch;
+
+    padding: 5px 2px 16px;
+  }
+
+  #cancerSpecialtiesGrid > *,
+  #treatmentsGrid > *,
+  #blogGrid > * {
+    display: block !important;
+
+    min-width: 0;
+
+    width: 100%;
+
+    scroll-snap-align: start;
+  }
+
+  #cancerSpecialtiesGrid::-webkit-scrollbar,
+  #treatmentsGrid::-webkit-scrollbar,
+  #blogGrid::-webkit-scrollbar {
+    height: 5px;
+  }
+
+  #cancerSpecialtiesGrid::-webkit-scrollbar-thumb,
+  #treatmentsGrid::-webkit-scrollbar-thumb,
+  #blogGrid::-webkit-scrollbar-thumb {
+    background: #b9c9dc;
+    border-radius: 10px;
+  }
+}
+
+/* -----------------------------------------
+   4. PHOTOS & VIDEOS - MOBILE FIX
+----------------------------------------- */
+
+@media (max-width: 767px) {
+  .home-gallery {
+    padding: 42px 0;
+    overflow: hidden;
+  }
+
+  .home-gallery .wrap {
+    width: 100%;
+    padding-left: 15px;
+    padding-right: 15px;
+    box-sizing: border-box;
+  }
+
+  .home-gallery .home-section-heading {
+    padding: 0 5px;
+    margin-bottom: 24px;
+  }
+
+  .gallery-tabs {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin: 0 auto 22px;
+  }
+
+  .gallery-tab {
+    flex: 1;
+    max-width: 170px;
+    min-height: 44px;
+    justify-content: center;
+    font-size: 15px;
+    padding: 10px 12px;
+    white-space: nowrap;
+  }
+
+  .gallery-tab-content {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .home-gallery #galleryPhotoGrid,
+  .home-gallery #galleryVideoGrid {
+    display: grid !important;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 12px !important;
+
+    width: 100%;
+
+    box-sizing: border-box;
+  }
+
+  .home-gallery #galleryPhotoGrid > *,
+  .home-gallery #galleryVideoGrid > * {
+    display: block !important;
+
+    min-width: 0;
+
+    width: 100%;
+
+    box-sizing: border-box;
+  }
+
+  .home-gallery #galleryPhotoGrid img,
+  .home-gallery #galleryVideoGrid img,
+  .home-gallery #galleryPhotoGrid video,
+  .home-gallery #galleryVideoGrid video {
+    width: 100%;
+
+    height: 145px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 9px;
+  }
+
+  .home-gallery-more {
+    margin-top: 22px;
+    text-align: center;
+  }
+}
+
+/* -----------------------------------------
+   5. SMALL MOBILE GALLERY
+----------------------------------------- */
+
+@media (max-width: 380px) {
+  .home-gallery #galleryPhotoGrid,
+  .home-gallery #galleryVideoGrid {
+    gap: 9px !important;
+  }
+
+  .home-gallery #galleryPhotoGrid img,
+  .home-gallery #galleryVideoGrid img,
+  .home-gallery #galleryPhotoGrid video,
+  .home-gallery #galleryVideoGrid video {
+    height: 125px;
+  }
+
+  .gallery-tab {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   HOME PAGE RESPONSIVE FIX
+   ========================================= */
+
+/* TABLET: 2 CARDS PER ROW */
+@media (min-width: 768px) and (max-width: 1199px) {
+  #cancerSpecialtiesGrid,
+  #treatmentsGrid,
+  #blogGrid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 22px !important;
+    overflow: visible !important;
+  }
+
+  #cancerSpecialtiesGrid > *,
+  #treatmentsGrid > *,
+  #blogGrid > * {
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box;
+  }
+}
+
+/* MOBILE: ONE CARD PER ROW */
+@media (max-width: 767px) {
+  /* SPECIALITIES */
+  #cancerSpecialtiesGrid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+    overflow: visible !important;
+  }
+
+  /* TREATMENTS */
+  #treatmentsGrid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+    overflow: visible !important;
+  }
+
+  /* BLOGS */
+  #blogGrid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+    overflow: visible !important;
+  }
+
+  #cancerSpecialtiesGrid > *,
+  #treatmentsGrid > *,
+  #blogGrid > * {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+  }
+
+  /* WHY CHOOSE */
+  .home-why-section {
+    padding: 42px 0 !important;
+  }
+
+  .home-why-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  .home-why-card {
+    width: 100% !important;
+    box-sizing: border-box;
+    padding: 22px 18px !important;
+    text-align: left !important;
+  }
+
+  .home-why-card h3 {
+    font-size: 18px !important;
+    line-height: 1.4;
+  }
+
+  .home-why-card p {
+    font-size: 15px !important;
+    line-height: 1.7;
+  }
+
+  /* PHOTOS & VIDEOS */
+  .home-gallery {
+    padding: 42px 0 !important;
+    overflow: hidden;
+  }
+
+  .home-gallery .wrap {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+    box-sizing: border-box;
+  }
+
+  .gallery-tabs {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    width: 100%;
+    margin-bottom: 22px !important;
+  }
+
+  .gallery-tab {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 45px;
+    padding: 10px 8px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px !important;
+    white-space: nowrap;
+  }
+
+  #galleryPhotoGrid,
+  #galleryVideoGrid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #galleryPhotoGrid > *,
+  #galleryVideoGrid > * {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  #galleryPhotoGrid img,
+  #galleryVideoGrid img,
+  #galleryVideoGrid video {
+    width: 100% !important;
+    height: 155px !important;
+    object-fit: cover;
+    display: block;
+    border-radius: 9px;
+  }
+
+  /* FAQ */
+  .home-faq-section {
+    padding: 42px 0 !important;
+  }
+
+  .home-faq {
+    width: 100%;
+    max-width: 100% !important;
+    gap: 11px !important;
+  }
+
+  .home-faq details {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .home-faq summary {
+    padding: 16px 48px 16px 15px !important;
+    font-size: 16px !important;
+    line-height: 1.5;
+  }
+
+  .home-faq details p {
+    padding: 14px 15px 17px !important;
+    font-size: 15px !important;
+    line-height: 1.7;
+  }
+
+  /* SECTION HEADINGS */
+  .home-section-heading {
+    margin-bottom: 24px !important;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .home-section-heading h2 {
+    font-size: 26px !important;
+    line-height: 1.3;
+  }
+
+  .home-section-heading > p:not(.kicker):not(.testimonial-demo-note) {
+    font-size: 15px !important;
+    line-height: 1.7;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 380px) {
+  #galleryPhotoGrid,
+  #galleryVideoGrid {
+    gap: 9px !important;
+  }
+
+  #galleryPhotoGrid img,
+  #galleryVideoGrid img,
+  #galleryVideoGrid video {
+    height: 125px !important;
+  }
+
+  .gallery-tab {
+    font-size: 14px !important;
+  }
+}
+
+/* =========================================
+   FINAL HOME PAGE RESPONSIVE FIX
+========================================= */
+
+/* DESKTOP - 1600px: FOUR CARDS */
+@media (min-width: 1501px) {
+  body main .home-row #cancerSpecialtiesGrid,
+  body main .home-row #treatmentsGrid,
+  body main .home-row #blogGrid,
+  body main .home-gallery #galleryPhotoGrid,
+  body main .home-gallery #galleryVideoGrid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+  }
+}
+
+/* LAPTOP - 1200px TO 1500px: THREE CARDS */
+@media (min-width: 1200px) and (max-width: 1500px) {
+  body main .home-row #cancerSpecialtiesGrid,
+  body main .home-row #treatmentsGrid,
+  body main .home-row #blogGrid,
+  body main .home-gallery #galleryPhotoGrid,
+  body main .home-gallery #galleryVideoGrid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 22px !important;
+  }
+
+  body main .home-row #cancerSpecialtiesGrid > :nth-child(n + 4),
+  body main .home-row #treatmentsGrid > :nth-child(n + 4),
+  body main .home-row #blogGrid > :nth-child(n + 4),
+  body main .home-gallery #galleryPhotoGrid > :nth-child(n + 4),
+  body main .home-gallery #galleryVideoGrid > :nth-child(n + 4) {
+    display: none !important;
+  }
+}
+
+/* TABLET - TWO COLUMNS, FOUR CARDS (2 ROWS) */
+@media (min-width: 768px) and (max-width: 1199px) {
+  body main .home-row #cancerSpecialtiesGrid,
+  body main .home-row #treatmentsGrid,
+  body main .home-row #blogGrid,
+  body main .home-gallery #galleryPhotoGrid,
+  body main .home-gallery #galleryVideoGrid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 20px !important;
+    overflow: visible !important;
+  }
+
+  body main .home-row #cancerSpecialtiesGrid > :nth-child(3),
+  body main .home-row #cancerSpecialtiesGrid > :nth-child(4),
+  body main .home-row #treatmentsGrid > :nth-child(3),
+  body main .home-row #treatmentsGrid > :nth-child(4),
+  body main .home-row #blogGrid > :nth-child(3),
+  body main .home-row #blogGrid > :nth-child(4),
+  body main .home-gallery #galleryPhotoGrid > :nth-child(3),
+  body main .home-gallery #galleryPhotoGrid > :nth-child(4),
+  body main .home-gallery #galleryVideoGrid > :nth-child(3),
+  body main .home-gallery #galleryVideoGrid > :nth-child(4) {
+    display: block !important;
+  }
+
+  body main .home-row #cancerSpecialtiesGrid > :nth-child(n + 5),
+  body main .home-row #treatmentsGrid > :nth-child(n + 5),
+  body main .home-row #blogGrid > :nth-child(n + 5),
+  body main .home-gallery #galleryPhotoGrid > :nth-child(n + 5),
+  body main .home-gallery #galleryVideoGrid > :nth-child(n + 5) {
+    display: none !important;
+  }
+}
+
+/* MOBILE - ONE CARD PER ROW, FOUR CARDS */
+@media (max-width: 767px) {
+  body main .home-row #cancerSpecialtiesGrid,
+  body main .home-row #treatmentsGrid,
+  body main .home-row #blogGrid,
+  body main .home-gallery #galleryPhotoGrid,
+  body main .home-gallery #galleryVideoGrid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 18px !important;
+    overflow: visible !important;
+    width: 100% !important;
+  }
+
+  body main .home-row #cancerSpecialtiesGrid > :nth-child(3),
+  body main .home-row #cancerSpecialtiesGrid > :nth-child(4),
+  body main .home-row #treatmentsGrid > :nth-child(3),
+  body main .home-row #treatmentsGrid > :nth-child(4),
+  body main .home-row #blogGrid > :nth-child(3),
+  body main .home-row #blogGrid > :nth-child(4),
+  body main .home-gallery #galleryPhotoGrid > :nth-child(3),
+  body main .home-gallery #galleryPhotoGrid > :nth-child(4),
+  body main .home-gallery #galleryVideoGrid > :nth-child(3),
+  body main .home-gallery #galleryVideoGrid > :nth-child(4) {
+    display: block !important;
+  }
+
+  body main .home-row #cancerSpecialtiesGrid > :nth-child(n + 5),
+  body main .home-row #treatmentsGrid > :nth-child(n + 5),
+  body main .home-row #blogGrid > :nth-child(n + 5),
+  body main .home-gallery #galleryPhotoGrid > :nth-child(n + 5),
+  body main .home-gallery #galleryVideoGrid > :nth-child(n + 5) {
+    display: none !important;
+  }
+
+  /* WHY CHOOSE - ONE BY ONE */
+  .home-why-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  .home-why-card {
+    width: 100%;
+    padding: 22px 18px !important;
+    text-align: left !important;
+    align-items: flex-start !important;
+  }
+
+  .home-why-card h3 {
+    font-size: 18px !important;
+  }
+
+  .home-why-card p {
+    font-size: 15px !important;
+    line-height: 1.7;
+  }
+
+  /* GALLERY */
+  .home-gallery .wrap {
+    width: 100% !important;
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+    box-sizing: border-box;
+  }
+
+  .gallery-tabs {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center;
+    gap: 10px !important;
+  }
+
+  .gallery-tab {
+    flex: 1;
+    min-width: 0 !important;
+    max-width: 170px;
+    font-size: 15px !important;
+    white-space: nowrap;
+  }
+
+  /* FAQ */
+  .home-faq summary {
+    font-size: 16px !important;
+    padding: 16px 48px 16px 15px !important;
+  }
+
+  .home-faq details p {
+    font-size: 15px !important;
+    line-height: 1.7;
+  }
+
+  /* SECTION HEADINGS */
+  .home-section-heading h2 {
+    font-size: 26px !important;
+    line-height: 1.3;
+  }
+
+  .home-section-heading > p:not(.kicker):not(.testimonial-demo-note) {
+    font-size: 15px !important;
+    line-height: 1.7;
+  }
+}
+
+/* HERO - TABLET */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .hero {
+    height: 500px !important;
+  }
+
+  .hero .slide h1 {
+    font-size: 42px !important;
+  }
+}
+
+/* HERO - MOBILE */
+@media (max-width: 767px) {
+  .hero {
+    height: 430px !important;
+  }
+
+  .hero .slide .wrap {
+    width: calc(100% - 82px) !important;
+    padding: 0 !important;
+  }
+
+  .hero .slide p {
+    font-size: 13px !important;
+    margin-bottom: 10px;
+  }
+
+  .hero .slide h1 {
+    font-size: 28px !important;
+    line-height: 1.25 !important;
+    margin-bottom: 10px;
+  }
+
+  .hero .slide h4 {
+    font-size: 15px !important;
+    line-height: 1.55;
+    margin-top: 8px;
+  }
+
+  /* BOOK APPOINTMENT + CONTACT SIDE BY SIDE */
+  .hero .slide .btns {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 8px !important;
+    width: 100%;
+    margin-top: 18px;
+  }
+
+  .hero .slide .btns .btn {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    padding: 10px 7px !important;
+    font-size: 13px !important;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .hero button.prev {
+    left: 5px !important;
+  }
+
+  .hero button.next {
+    right: 5px !important;
+  }
+
+  .hero button.prev,
+  .hero button.next {
+    width: 32px;
+    height: 32px;
+    font-size: 21px;
+  }
+}
+/* =========================================
+   DESKTOP - ONLY ONE ROW
+========================================= */
+
+@media (min-width: 1200px) {
+  body main #cancerSpecialtiesGrid,
+  body main #treatmentsGrid,
+  body main #blogGrid,
+  body main #galleryPhotoGrid,
+  body main #galleryVideoGrid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    grid-auto-flow: column !important;
+    grid-auto-columns: minmax(0, 1fr) !important;
+    gap: 22px !important;
+    overflow: hidden !important;
+  }
+
+  body main #cancerSpecialtiesGrid > :nth-child(n + 5),
+  body main #treatmentsGrid > :nth-child(n + 5),
+  body main #blogGrid > :nth-child(n + 5),
+  body main #galleryPhotoGrid > :nth-child(n + 5),
+  body main #galleryVideoGrid > :nth-child(n + 5) {
+    display: none !important;
+  }
+}
+
+/* GALLERY VIEW MORE BUTTON - CENTER ALIGNMENT */
+
+.home-gallery .home-gallery-more {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  margin: 30px auto 0 !important;
+  padding: 0 !important;
+  text-align: center !important;
+  position: relative;
+  clear: both;
+}
+
+.home-gallery .home-gallery-more a,
+.home-gallery .home-gallery-more button {
+  display: inline-flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: auto !important;
+  margin: 0 auto !important;
+  float: none !important;
+}
+@media (max-width: 767px) {
+  .home-gallery .home-gallery-more {
+    margin-top: 24px !important;
+    justify-content: center !important;
+  }
+}
+

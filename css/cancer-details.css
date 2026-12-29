@@ -1,0 +1,241 @@
+
+/* ===== cancer-details.css updates ===== */
+.dt-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+.dt-split > :only-child {
+  grid-column: 1/-1;
+}
+.dt-split img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.dt-sec {
+  margin-top: 52px;
+}
+.dt-sec h3 {
+  font-size: 26px;
+  margin-bottom: 14px;
+}
+.dt-sec ul,
+.dt-sec ol {
+  padding-left: 20px;
+}
+.dt-sec li {
+  margin: 8px 0;
+}
+.dt-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  list-style: none;
+  padding: 0 !important;
+  counter-reset: s;
+}
+.dt-cards li {
+  background: #fff;
+  border: 1px solid #e6e8ef;
+  border-top: 3px solid #0b49a0;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 0;
+}
+.dt-steps li::before {
+  counter-increment: s;
+  content: counter(s);
+  display: block;
+  font-weight: 700;
+  font-size: 22px;
+  color: #b8246f;
+  margin-bottom: 6px;
+}
+.dt-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.dt-box {
+  border: 1px solid #e6e8ef;
+  border-radius: 16px;
+  padding: 26px;
+  background: #f7f9fd;
+}
+.dt-box + .dt-box {
+  background: #fff4fa;
+}
+.dt-cta {
+  margin-top: 44px;
+  background: #072f69;
+  color: #fff;
+  border-radius: 16px;
+  padding: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+.dt-note {
+  margin-top: 16px;
+  color: #606b78;
+}
+@media (max-width: 1199px) {
+  .dt-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  .dt-split,
+  .dt-two,
+  .dt-cards {
+    grid-template-columns: 1fr;
+  }
+  .dt-sec {
+    margin-top: 36px;
+  }
+}
+
+/* == round 4 == */
+.sp {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr);
+  gap: 44px;
+  align-items: start;
+}
+.sp aside {
+  display: grid;
+  gap: 22px;
+}
+.sp aside img {
+  width: 100%;
+  border-radius: 14px;
+}
+.sp-list,
+.sp-cta {
+  border: 1px solid #e6e8ef;
+  border-radius: 14px;
+  padding: 22px;
+}
+.sp-list a {
+  display: block;
+  padding: 11px 14px;
+  border-radius: 8px;
+  margin-top: 8px;
+  background: #f4f7fc;
+}
+.sp-list a.on {
+  background: #0b49a0;
+  color: #fff;
+}
+.sp-cta {
+  background: #072f69;
+  color: #fff;
+}
+.sp-cta h3 {
+  color: #fff;
+}
+.sp article h2 {
+  text-align: left !important;
+}
+.sp article h3 {
+  margin: 28px 0 10px;
+}
+.sp-boxes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.sp-boxes div {
+  border: 1px solid #e6e8ef;
+  border-radius: 12px;
+  padding: 20px;
+}
+.sp-boxes i {
+  font-size: 26px;
+  color: #b8246f;
+}
+@media (max-width: 900px) {
+  .sp {
+    grid-template-columns: 1fr;
+  }
+  .sp article {
+    order: -1;
+  }
+  .sp-boxes {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* LEFT SIDEBAR STICKY AFTER REACHING ITS POSITION */
+@media (min-width: 901px) {
+  .sp {
+    display: grid;
+    grid-template-columns: 340px minmax(0, 1fr);
+    gap: 44px;
+    align-items: stretch;
+  }
+
+  .sp aside {
+    position: sticky !important;
+    top: 120px !important;
+    align-self: start !important;
+    height: fit-content !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .sp article {
+    min-width: 0;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}
+
+/* TABLET AND MOBILE */
+@media (max-width: 900px) {
+  .sp {
+    grid-template-columns: 1fr;
+  }
+
+  .sp aside {
+    position: static !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .sp article {
+    height: auto !important;
+    overflow: visible !important;
+  }
+}
+
+/* TREATMENT OPTION - ICON BESIDE HEADING */
+.sp-boxes div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 12px;
+  row-gap: 8px;
+}
+
+.sp-boxes div i {
+  font-size: 24px;
+  color: #b8246f;
+  flex-shrink: 0;
+}
+
+.sp-boxes div h4 {
+  margin: 0;
+  flex: 1;
+}
+
+.sp-boxes div p {
+  width: 100%;
+  margin: 5px 0 0;
+}

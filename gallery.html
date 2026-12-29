@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Gallery | Dr. B. Mahendra Varma</title>
+    <meta
+      name="description"
+      content="Surgical oncology photos and educational videos."
+    />
+    <link rel="icon" href="assets/images/logo-full.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/header-footer.css" />
+    <link rel="stylesheet" href="css/site-refinements.css" />
+    <link rel="stylesheet" href="css/gallery.css" />
+  </head>
+  <body>
+    <div class="shared-header"></div>
+    <main>
+      <section class="gallery-breadcrumb">
+        <div class="gallery-container">
+          <div class="gallery-breadcrumb-links">
+            <a href="index.html">Home</a
+            ><i class="fa-solid fa-chevron-right"></i><span>Gallery</span>
+          </div>
+          <h1>Gallery</h1>
+          <p>
+            Explore selected educational media and gallery photographs related
+            to surgical oncology and cancer awareness.
+          </p>
+        </div>
+      </section>
+      <section class="gallery-main-section sec">
+        <div class="gallery-container">
+          <div class="gallery-heading">
+            <span class="gallery-section-label">MEDIA GALLERY</span>
+            <h2>Photos & <span>Videos</span></h2>
+            <p>
+              Choose a tab to view photographs or video resources. You can add
+              your own YouTube video IDs to the gallery data in the JavaScript
+              file.
+            </p>
+          </div>
+          <div class="gallery-tabs">
+            <button class="gallery-tab active" type="button" data-tab="photos">
+              <i class="fa-regular fa-images"></i> Photos</button
+            ><button class="gallery-tab" type="button" data-tab="videos">
+              <i class="fa-brands fa-youtube"></i> Videos
+            </button>
+          </div>
+          <div class="gallery-tab-content active" id="photosContent">
+  <div class="photo-gallery-grid" id="galleryPhotoGrid"></div>
+
+  <button class="gallery-more-btn" id="photoMoreBtn" type="button" hidden>
+    View More <i class="fa-solid fa-arrow-down"></i>
+  </button>
+</div>
+        <div class="gallery-tab-content" id="videosContent">
+  <div class="video-gallery-grid" id="galleryVideoGrid"></div>
+
+  <button class="gallery-more-btn" id="videoMoreBtn" type="button" hidden>
+    View More <i class="fa-solid fa-arrow-down"></i>
+  </button>
+</div>
+        </div>
+      </section>
+    </main>
+    <div class="gallery-modal photo-modal" id="photoModal" aria-hidden="true">
+      <div class="gallery-modal-backdrop photo-modal-backdrop"></div>
+      <div class="gallery-photo-modal-box">
+        <button
+          class="gallery-modal-close photo-modal-close"
+          type="button"
+          aria-label="Close"
+        >
+          <i class="fa-solid fa-xmark"></i></button
+        ><img id="modalPhoto" src="" alt="Selected gallery image" />
+      </div>
+    </div>
+    <div class="gallery-modal video-modal" id="videoModal" aria-hidden="true">
+      <div class="gallery-modal-backdrop video-modal-backdrop"></div>
+      <div class="gallery-video-modal-box">
+        <button
+          class="gallery-modal-close video-modal-close"
+          type="button"
+          aria-label="Close"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="gallery-video-frame">
+          <iframe
+            id="galleryVideoFrame"
+            src=""
+            title="Dr. Mahendra Varma educational video"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+              web-share;
+            "
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </div>
+
+   <div class="shared-footer"></div>
+
+<script src="js/shared.js"></script>
+<script src="js/site-interactions.js"></script>
+<script src="js/gallery.js"></script>
+
+</body>
+</html>
+

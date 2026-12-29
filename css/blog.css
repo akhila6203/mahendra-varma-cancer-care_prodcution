@@ -1,0 +1,115 @@
+
+body #blogGrid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 26px;
+}
+@media (max-width: 1500px) {
+  body #blogGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+  .home-row #blogGrid > :nth-child(n + 4) {
+    display: none !important;
+  }
+}
+@media (max-width: 1023px) {
+  body #blogGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  .home-row #blogGrid > :nth-child(n + 3) {
+    display: none !important;
+  }
+}
+@media (max-width: 640px) {
+  body #blogGrid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+.bcard {
+  border: 1px solid #e6e8ef;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 10px 26px rgba(7, 47, 105, 0.08);
+}
+.bcard[hidden] {
+  display: none !important;
+}
+.bimg {
+  position: relative;
+}
+.bimg img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+.bimg span {
+  position: absolute;
+  left: 16px;
+  bottom: 14px;
+  background: #072f69;
+  color: #fff;
+  border-radius: 30px;
+  padding: 3px 14px;
+}
+.bbody {
+  padding: 18px;
+}
+.bbody h3 {
+  margin: 8px 0;
+  font-size: 19px;
+}
+.bbody strong {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  color: #072f69;
+}
+.bbody strong i {
+  background: #072f69;
+  color: #fff;
+  border-radius: 50%;
+  padding: 8px;
+}
+.pager {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 34px;
+}
+.pager button {
+  min-width: 44px;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid #dbe0ea;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+.pager .on {
+  background: #0b49a0;
+  color: #fff;
+}
+.pager button:disabled {
+  opacity: 0.4;
+}
+
+body #blogGrid {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+}
+@media (max-width: 1500px) {
+  body #blogGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 1023px) {
+  body #blogGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 640px) {
+  body #blogGrid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}

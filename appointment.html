@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Appointment | Mahendra Varma Cancer Care</title>
+    <meta name="description" content="Request a consultation appointment." />
+    <meta name="keywords" content="book cancer surgeon appointment" />
+    <link rel="icon" href="assets/images/logo-full.png" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/header-footer.css" />
+    <link rel="stylesheet" href="css/site-refinements.css" />
+    <link rel="stylesheet" href="css/contact-appointment.css" />
+  </head>
+  <body>
+    <div class="shared-header"></div>
+    <main>
+      <section class="ux-banner">
+        <h1>Appointment</h1>
+        <p>Share your details to request a consultation.</p>
+        <nav><a href="index.html">Home</a> / <span>Appointment</span></nav>
+      </section>
+      <section class="sec tint">
+        <div class="wrap duo appt">
+          <div>
+            <p class="kicker">— GET IN TOUCH</p>
+            <h2>Book Your Consultation</h2>
+            <p>
+              Take the first step. Share your details and our team will respond.
+            </p>
+            <div class="step">
+              <b>01</b>
+              <div>
+                <h4>Submit Request</h4>
+                <p>Fill the form with your contact details and concern.</p>
+              </div>
+            </div>
+            <div class="step">
+              <b>02</b>
+              <div>
+                <h4>Confirmation Call</h4>
+                <p>Your slot is confirmed by phone.</p>
+              </div>
+            </div>
+            <div class="step">
+              <b>03</b>
+              <div>
+                <h4>Consultation</h4>
+                <p>Visit KIMS Hospitals, Kondapur with your reports.</p>
+              </div>
+            </div>
+            <div class="direct">
+              <h4>Contact Directly</h4>
+              <a href="tel:+918977169957"
+                ><i class="fa-solid fa-phone"></i> +91 89771 69957</a
+              >
+              <a href="mailto:bmvarma10@gmail.com"
+                ><i class="fa-regular fa-envelope"></i>
+                bmvarma10@gmail.com</a
+              >
+              <a
+                class="wa"
+                href="https://wa.me/918977169957"
+                target="_blank"
+                rel="noopener"
+                ><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a
+              >
+            </div>
+          </div>
+          <form class="form panel cols" action="send-mail.php" method="POST">
+            <input type="hidden" name="form_type" value="appointment">
+
+            <div style="display:none;">
+              <input type="text" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="span">
+              <h3>Request Appointment</h3>
+              <p>
+                Fields marked * are required. Submitting sends your appointment request to our team by email.
+              </p>
+            </div>
+            <label
+              >First Name *<input
+                name="First_name"
+                type="text"
+                placeholder="First name"
+                required
+            /></label>
+            <label
+              >Last Name *<input
+                name="Last_name"
+                type="text"
+                placeholder="Last name"
+                required
+            /></label>
+            <label
+              >Phone / WhatsApp *<input
+                name="Mobile"
+                type="tel"
+                placeholder="+91 or country code"
+                required
+            /></label>
+            <label
+              >Email<input
+                name="Email"
+                type="email"
+                placeholder="your@email.com"
+            /></label>
+            <label
+              >Preferred Date *<input name="Date" type="date" required
+            /></label>
+            <label
+              >Preferred Time *<input
+                name="Time"
+                type="time"
+                min="09:00"
+                max="17:00"
+                required
+            /></label>
+            <label
+              >Age<input
+                name="Age"
+                type="number"
+                min="0"
+                max="120"
+                placeholder="e.g. 52"
+            /></label>
+            <label
+              >Gender<select name="Gender">
+                <option value="">Select</option>
+                <option>Female</option>
+                <option>Male</option>
+                <option>Other</option>
+              </select></label
+            >
+            <label
+              >City<input name="City" type="text" placeholder="Hyderabad"
+            /></label>
+            <label class="two"
+              >Cancer Type / Concern *<select name="Concern" required>
+                <option value="">Select concern area</option>
+                <option>Not sure</option>
+                <option>Gynaecological Cancers</option>
+                <option>Breast Cancer</option>
+                <option>Colorectal Cancer</option>
+                <option>Oesophageal and Stomach Cancer</option>
+                <option>Liver, Gallbladder and Pancreas Cancer</option>
+                <option>Peritoneal Surface Cancers</option>
+                <option>Recurrent Pelvic Cancers</option>
+                <option>Urological Cancers</option>
+              </select></label
+            >
+            <label
+              >Consultation Type<select name="Consultation_type">
+                <option>In-Person (KIMS)</option>
+              </select></label
+            >
+            <label class="span"
+              >Medical Summary *<textarea
+                name="Summary"
+                rows="3"
+                required
+                placeholder="Describe your symptoms, diagnosis or questions..."
+              ></textarea>
+            </label>
+            <button type="submit" class="btn full span">
+  <i class="fa-regular fa-calendar"></i> Submit Appointment Request
+</button>
+            <!-- <button class="btn full span">
+              <i class="fa-regular fa-calendar"></i> Submit Appointment Request
+            </button> -->
+          </form>
+        </div>
+      </section>
+    </main>
+    <div class="shared-footer"></div>
+    <script src="js/shared.js"></script>
+    <script src="js/contact-appointment.js"></script>
+    <script src="js/site-interactions.js"></script>
+  </body>
+</html>

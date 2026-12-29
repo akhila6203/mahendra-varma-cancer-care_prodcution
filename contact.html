@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact Us | Mahendra Varma Cancer Care</title>
+  <meta name="description" content="Contact Dr. B. Mahendra Varma at KIMS Hospitals, Kondapur, Hyderabad, for consultation and cancer care enquiries.">
+  <link rel="icon" href="assets/images/logo-full.png" />
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/header-footer.css">
+  <link rel="stylesheet" href="css/site-refinements.css">
+  <link rel="stylesheet" href="css/contact-appointment.css">
+</head>
+
+<body>
+
+  <div class="shared-header"></div>
+
+  <main class="contact-page">
+
+    <!-- Page Banner -->
+    <section class="ux-banner contact-banner">
+      <h1>Contact Us</h1>
+      <p>We are here to help you with consultation enquiries and appointment information.</p>
+      <nav>
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Contact Us</span>
+      </nav>
+    </section>
+
+    <!-- Contact Information and Form -->
+    <section class="sec contact-section">
+      <div class="contact-page-container">
+
+        <!-- <div class="contact-heading">
+          <span class="kicker">GET IN TOUCH</span>
+          <h2>We're Here to Help You</h2>
+          <p>
+            Have a question or need information about a consultation?
+            Get in touch with us using the contact details below or send us a message.
+          </p>
+        </div> -->
+
+        <div class="contact-layout">
+
+          <!-- Contact Information -->
+          <div class="contact-information">
+
+            <div class="contact-info-heading">
+              <h3>Contact Information</h3>
+              <p>Reach out to us for your enquiries.</p>
+            </div>
+
+            <a class="contact-info-card" href="tel:+918977169957">
+              <span class="contact-info-icon">
+                <i class="fa-solid fa-phone"></i>
+              </span>
+              <span class="contact-info-content">
+                <small>PHONE / WHATSAPP</small>
+                <strong>+91 89771 69957</strong>
+                <span>Call or message us</span>
+              </span>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-info-arrow"></i>
+            </a>
+
+            <a class="contact-info-card" href="mailto:bmvarma10@gmail.com">
+              <span class="contact-info-icon">
+                <i class="fa-solid fa-envelope"></i>
+              </span>
+              <span class="contact-info-content">
+                <small>EMAIL ADDRESS</small>
+                <strong>bmvarma10@gmail.com</strong>
+                <span>Send us your enquiry</span>
+              </span>
+              <i class="fa-solid fa-arrow-up-right-from-square contact-info-arrow"></i>
+            </a>
+
+            <div class="contact-info-card">
+              <span class="contact-info-icon">
+                <i class="fa-solid fa-location-dot"></i>
+              </span>
+              <span class="contact-info-content">
+                <small>HOSPITAL ADDRESS</small>
+                <strong>KIMS Hospitals</strong>
+                <span>
+                  1-112/11, Raghavendra Colony, Kondapur,Serilingampally,
+                  Hyderabad, Telangana 500084
+                </span>
+              </span>
+            </div>
+
+            <div class="contact-info-card">
+              <span class="contact-info-icon">
+                <i class="fa-regular fa-clock"></i>
+              </span>
+              <span class="contact-info-content">
+                <small>WORKING HOURS</small>
+                <strong>9:00 AM – 5:00 PM</strong>
+                <span>Please contact us for appointment information.</span>
+              </span>
+            </div>
+
+            <div class="contact-help-box">
+              <span class="contact-help-icon">
+                <i class="fa-solid fa-headset"></i>
+              </span>
+              <div>
+                <h4>Need Assistance?</h4>
+                <p>Contact us directly for consultation-related enquiries.</p>
+                <a href="https://wa.me/918977169957" target="_blank" rel="noopener">
+                  Chat on WhatsApp
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-card">
+
+            <div class="contact-form-heading">
+              <span class="kicker">SEND AN ENQUIRY</span>
+              <h3>Send Us a Message</h3>
+              <p>Fill in the details below and our team will receive your enquiry by email.</p>
+            </div>
+
+            <!-- <form class="form contact-form"> -->
+            <form class="form contact-form" action="send-mail.php" method="POST">
+              <input type="hidden" name="form_type" value="contact">
+
+<div style="display:none;">
+  <input type="text" name="website" tabindex="-1" autocomplete="off">
+</div>
+              <div class="contact-form-grid">
+
+                <label>
+                  Full Name <span>*</span>
+                  <input name="Name" type="text"
+                    placeholder="Enter your full name"
+                    autocomplete="name" required>
+                </label>
+
+                <label>
+                  Phone Number <span>*</span>
+                  <input name="Phone" type="tel"
+                    placeholder="Enter your phone number"
+                    autocomplete="tel" required>
+                </label>
+
+                <label>
+                  Email Address
+                  <input name="Email" type="email"
+                    placeholder="Enter your email address"
+                    autocomplete="email">
+                </label>
+
+                <label>
+                  Subject
+                  <select name="Subject">
+                    <option value="">Select an enquiry</option>
+                    <option value="Consultation Enquiry">Consultation Enquiry</option>
+                    <option value="Second Opinion">Second Opinion</option>
+                    <option value="Appointment Enquiry">Appointment Enquiry</option>
+                    <option value="General Enquiry">General Enquiry</option>
+                  </select>
+                </label>
+
+                <label class="contact-message-field">
+                  Your Message <span>*</span>
+                  <textarea name="Message" rows="5"
+                    placeholder="Write your message here..." required></textarea>
+                </label>
+
+              </div>
+
+              <button type="submit" class="btn contact-submit-btn">
+                Send Message
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+
+              <p class="contact-form-note">
+                <i class="fa-solid fa-lock"></i>
+                Your information will be used to respond to your enquiry.
+              </p>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="contact-map-section">
+      <div class="contact-page-container">
+
+        <div class="contact-map-heading">
+          <span class="kicker">OUR LOCATION</span>
+          <h2>Find Us at KIMS Hospitals</h2>
+          <p>Kondapur,Serilingampally, Hyderabad, Telangana 500084</p>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=KIMS+Hospitals+Kondapur+Hyderabad"
+            target="_blank"
+            rel="noopener"
+            class="contact-directions-btn"
+          >
+            <i class="fa-solid fa-location-arrow"></i>
+            Get Directions
+          </a>
+        </div>
+
+        <div class="contact-map-frame">
+          <iframe
+            title="KIMS Hospitals Kondapur location map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=KIMS+Hospitals%2C+1-112%2F11%2C+Raghavendra+Colony%2C+Kondapur%2C+Hyderabad%2C+Telangana+500084&output=embed">
+          </iframe>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div class="shared-footer"></div>
+
+  <script src="js/shared.js"></script>
+  <script src="js/contact-appointment.js"></script>
+  <script src="js/site-interactions.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+

@@ -1,0 +1,753 @@
+
+/* =====================================
+   ABOUT PAGE - BLUE THEME
+===================================== */
+
+.about-section-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 30px;
+}
+
+.about-section-heading .kicker {
+  color: #0b49a0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.about-section-heading h2 {
+  color: #183b62;
+  font-size: clamp(24px, 3vw, 32px);
+  margin: 0 0 10px;
+}
+
+.about-section-heading > p:last-child {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =====================================
+   SECOND SECTION - PROFESSIONAL PROFILE
+===================================== */
+
+.about-professional-section {
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+.ux-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.ux-tabs button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 11px 22px;
+  border: 1px solid #d5dfeb;
+  border-radius: 5px;
+  background: #fff;
+  color: #0b49a0;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.ux-tabs button:hover {
+  background: #edf4fc;
+  border-color: #0b49a0;
+}
+
+.ux-tabs button.on {
+  color: #fff;
+  background: #0b49a0;
+  border-color: #0b49a0;
+}
+
+.about-tab-content {
+  padding: 25px;
+  border: 1px solid #dfe7f0;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.ux-pane {
+  display: none;
+}
+
+.ux-pane.on {
+  display: block;
+}
+
+.tab-heading {
+  margin-bottom: 22px;
+}
+
+.tab-heading h3 {
+  color: #183b62;
+  font-size: 20px;
+  margin: 0 0 6px;
+}
+
+.tab-heading p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* =====================================
+   QUALIFICATIONS
+===================================== */
+
+.qualification-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.qualification-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 19px;
+  border: 1px solid #e0e8f1;
+  border-radius: 7px;
+  background: #f8faff;
+}
+
+.qualification-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  color: #0b49a0;
+  background: #e8f0fb;
+  border-radius: 6px;
+  font-size: 18px;
+}
+
+.qualification-item h3 {
+  color: #183b62;
+  font-size: 15px;
+  margin: 0 0 5px;
+}
+
+.qualification-item p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* =====================================
+   EXPERIENCE
+===================================== */
+
+.experience-list {
+  max-width: 850px;
+  margin: 0 auto;
+  padding-left: 22px;
+  position: relative;
+}
+
+.experience-list::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  bottom: 20px;
+  left: 6px;
+  width: 2px;
+  background: #d6e1ef;
+}
+
+.experience-item {
+  position: relative;
+  padding: 15px 18px;
+  margin-bottom: 12px;
+  border: 1px solid #e0e8f1;
+  border-radius: 6px;
+  background: #f8faff;
+}
+
+.experience-item:last-child {
+  margin-bottom: 0;
+}
+
+.experience-marker {
+  position: absolute;
+  top: 20px;
+  left: -22px;
+  width: 12px;
+  height: 12px;
+  border: 3px solid #0b49a0;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.experience-tag {
+  display: inline-block;
+  color: #0b49a0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  margin-bottom: 5px;
+}
+
+.experience-item h3 {
+  color: #183b62;
+  font-size: 16px;
+  margin: 0 0 5px;
+}
+
+.experience-item p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* =====================================
+   EXPERTISE
+===================================== */
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.expertise-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 16px;
+  border: 1px solid #e0e8f1;
+  border-radius: 6px;
+  background: #f8faff;
+}
+
+.expertise-item > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  color: #0b49a0;
+  background: #e8f0fb;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.expertise-item h3 {
+  color: #183b62;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0 0 5px;
+}
+
+.expertise-item p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* =====================================
+   VISION AND MISSION
+===================================== */
+
+.about-vision-section {
+  padding-top: 45px;
+  padding-bottom: 45px;
+}
+
+.vision-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.vision-mission-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid #e0e8f1;
+  border-radius: 7px;
+  background: #fff;
+}
+
+.vm-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 43px;
+  width: 43px;
+  height: 43px;
+  color: #0b49a0;
+  background: #e8f0fb;
+  border-radius: 6px;
+  font-size: 18px;
+}
+
+.vision-mission-item h3 {
+  color: #183b62;
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+.vision-mission-item p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* =====================================
+   WHY CHOOSE US
+===================================== */
+
+.about-why-section {
+  padding-top: 45px;
+  padding-bottom: 45px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.why-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 19px;
+  border: 1px solid #e0e8f1;
+  border-radius: 7px;
+  background: #fff;
+}
+
+.why-item > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  color: #0b49a0;
+  background: #e8f0fb;
+  border-radius: 6px;
+  font-size: 17px;
+}
+
+.why-item h3 {
+  color: #183b62;
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+.why-item p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* =====================================
+   FAQ - IMAGE LEFT, QUESTIONS RIGHT
+   No outer white card
+===================================== */
+
+.about-faq-section {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.faq-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.faq-image {
+  width: 100%;
+  height: 100%;
+  min-height: 520px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.faq-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.about-faq {
+  width: 100%;
+}
+
+.about-faq details {
+  margin-bottom: 11px;
+  border-bottom: 1px solid #d7e0ec;
+  background: transparent;
+}
+
+.about-faq summary {
+  position: relative;
+  padding: 14px 38px 14px 0;
+  color: #183b62;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+  list-style: none;
+}
+
+.about-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.about-faq summary::after {
+  content: "+";
+  position: absolute;
+  top: 50%;
+  right: 5px;
+  transform: translateY(-50%);
+  color: #0b49a0;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.about-faq details[open] summary {
+  color: #0b49a0;
+}
+
+.about-faq details[open] summary::after {
+  content: "−";
+}
+
+.about-faq details p {
+  padding: 0 25px 14px 0;
+  margin: 0;
+  color: #586b7d;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 900px) {
+  .qualification-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-layout {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 22px;
+  }
+
+  .faq-image,
+  .faq-image img {
+    min-height: 500px;
+  }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 700px) {
+  .about-professional-section,
+  .about-faq-section {
+    padding-top: 35px;
+    padding-bottom: 35px;
+  }
+
+  .ux-tabs {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .ux-tabs button {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .about-tab-content {
+    padding: 17px 13px;
+  }
+
+  .expertise-grid,
+  .vision-mission-grid,
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .qualification-item {
+    padding: 15px;
+  }
+
+  .faq-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .faq-image {
+    height: 280px;
+    min-height: 280px;
+  }
+
+  .faq-image img {
+    height: 280px;
+    min-height: 280px;
+  }
+
+  .about-section-heading {
+    margin-bottom: 23px;
+  }
+
+  .about-section-heading h2 {
+    font-size: 25px;
+  }
+
+  .vision-mission-item,
+  .why-item {
+    padding: 16px;
+  }
+
+  .about-faq summary {
+    font-size: 13px;
+  }
+}
+/* WHY CHOOSE US */
+.why-choose-section {
+  padding: 65px 0;
+  background: #f7f9fc;
+}
+
+.why-choose-section .section-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 38px;
+}
+
+.why-choose-section .section-heading h2 {
+  color: #183b62;
+  margin: 8px 0 12px;
+}
+
+.why-choose-section .section-heading p:last-child {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.why-card {
+  background: #fff;
+  padding: 28px 20px;
+  border: 1px solid #e5eaf1;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+  border-color: #0b49a0;
+  box-shadow: 0 10px 25px rgba(11, 73, 160, 0.10);
+}
+
+.why-icon {
+  width: 62px;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: #eaf1fb;
+  color: #0b49a0;
+  font-size: 25px;
+}
+
+.why-card h3 {
+  color: #183b62;
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.why-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .why-choose-section {
+    padding: 40px 0;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .why-card {
+    padding: 24px 18px;
+  }
+}
+
+
+/* FAQ - NO BOX OR CARD DESIGN */
+.faq-section {
+  padding: 65px 0;
+}
+
+.faq-layout {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.faq-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.faq-content {
+  width: 100%;
+}
+
+.faq-content details {
+  padding: 17px 0;
+  border-bottom: 1px solid #e2e8f0;
+  background: transparent;
+}
+
+.faq-content details:first-child {
+  border-top: 1px solid #e2e8f0;
+}
+
+.faq-content summary {
+  color: #183b62;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  line-height: 1.6;
+  list-style: none;
+  position: relative;
+  padding-right: 30px;
+}
+
+.faq-content summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-content summary::after {
+  content: "+";
+  position: absolute;
+  right: 4px;
+  top: 0;
+  color: #0b49a0;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.faq-content details[open] summary::after {
+  content: "−";
+}
+
+.faq-content details p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 12px 0 0;
+  padding-right: 15px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .why-choose-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .faq-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  .faq-image img {
+    min-height: 350px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .why-choose-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .why-choose-section,
+  .faq-section {
+    padding: 40px 0;
+  }
+
+  .faq-layout {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .faq-image img {
+    min-height: 230px;
+    max-height: 280px;
+  }
+
+  .faq-content summary {
+    font-size: 15px;
+  }
+}
